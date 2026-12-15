@@ -383,7 +383,7 @@
       <!-- 收信人称呼 -->
       <div class="flex items-center justify-between mb-2.5">
         <h1 id="displayRecipient" class="font-serif-sc text-lg sm:text-xl font-bold text-amber-200 tracking-wide">
-          To：我的老婆程程
+          To：最爱的你
         </h1>
         <span class="text-xs px-2.5 py-0.5 rounded-full bg-rose-500/20 border border-rose-300/30 text-rose-200">
           Dec 25
@@ -392,17 +392,11 @@
 
       <!-- 情书正文（支持自然换行，高度自适应且防溢出） -->
       <div class="letter-scroll max-h-[26dvh] overflow-y-auto pr-1">
-        <p id="displayMessage" class="font-serif-sc text-sm sm:text-[15px] leading-relaxed text-amber-50/95 whitespace-pre-line">今天是我们相爱相识的第184天
-也是陪你过的第一个圣诞节
-虽然我今年的圣诞节没法在你身边陪你
-但是我依然很开心
-因为有你在我背后默默的支持我
-就算我们彼此分隔两地
-但我们的心一直连在一起
-謝謝你一直支持我
-謝謝你一直体谅我
-謝謝你一直关心我
-謝謝你出现在我生命之中</p>
+        <p id="displayMessage" class="font-serif-sc text-sm sm:text-[15px] leading-relaxed text-amber-50/95 whitespace-pre-line">圣诞快乐呀，我的女孩。
+
+外面的冬天虽然有点冷，但一想到有你在身边，心里就变得暖洋洋的。谢谢你这一年带给我的所有开心、温柔和陪伴。
+
+希望这棵亮晶晶的圣诞树能把所有的好运都带给你，愿你每天都吃好睡好、无忧无虑。今年的圣诞节我们一起过，以后的每一个冬天，我都想牵着你的手一起走。✨</p>
       </div>
 
       <!-- 落款与互动按钮 -->
@@ -413,7 +407,7 @@
         </button>
 
         <p id="displaySender" class="font-serif-sc text-sm text-amber-200/90 italic">
-          —— 永远爱你的华锋
+          —— 永远爱你的我
         </p>
       </div>
     </div>
@@ -479,21 +473,24 @@
      * ============================================================================
      */
     const defaultData = {
-      recipient: 'To：最爱的你',
+      recipient: 'To：我的老婆程程',
       message:
         '圣诞快乐呀，我的女孩。\n\n外面的冬天虽然有点冷，但一想到有你在身边，心里就变得暖洋洋的。谢谢你这一年带给我的所有开心、温柔和陪伴。\n\n希望这棵亮晶晶的圣诞树能把所有的好运都带给你，愿你每天都吃好睡好、无忧无虑。今年的圣诞节我们一起过，以后的每一个冬天，我都想牵着你的手一起走。✨',
-      sender: '—— 永远爱你的我'
+      sender: '—— 永远爱你的华锋'
     };
 
     const sweetWishes = [
-      '圣诞快乐，我的唯一 ❤️',
-      '有你在的冬天一点都不冷 ❄️',
-      '愿你永远被爱与温柔包围 ✨',
-      '明年圣诞也要一起过哦 🎄',
-      '你是我最棒的圣诞礼物 🎁',
-      '希望你每天都开开心心 🌟',
-      '超级超级喜欢你！💕',
-      '想陪你看每一次初雪 🌨️'
+      '今天是我们相爱相识的第184天',
+      '也是陪你过的第一个圣诞节',
+      '虽然我今年的圣诞节没法在你身边陪你',
+      '但是我依然很开心',
+      '因为有你在我背后默默的支持我',
+      '就算我们彼此分隔两地',
+      '但我们的心一直连在一起',
+      '謝謝你一直支持我',
+      '謝謝你一直体谅我',
+      '謝謝你一直关心我',
+      '謝謝你出现在我生命之中'
     ];
 
     let cardState = { ...defaultData };
